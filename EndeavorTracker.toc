@@ -1,8 +1,8 @@
 ## Title: EndeavorTracker
-## Interface: 120105
-## Notes: Track your favorite Endeavors (1.2.4)
+## Interface: 120107
+## Notes: Track your favorite Endeavors (1.2.5)
 ## Author: opussf
-## Version: 1.2.4
+## Version: 1.2.5
 ## Description: Track your favorite Endeavors
 ## SavedVariables: Endeavor_data
 
